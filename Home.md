@@ -12,11 +12,10 @@
 > * **Move Forward** - moving forward by one cell in snail's heading direction;
 > * **Turn Left** - turn CCW by 90deg, staying in current cell;
 > * **Turn Right** - turn CW by 90deg, staying in current cell;
-![Snail Commands](https://github.com/kakhao/SnailLabyrinth/blob/main/Moves.png width=50% height=50%)
-<img src="https://github.com/kakhao/SnailLabyrinth/blob/main/Moves.png" width="300">
+<img src="https://github.com/kakhao/SnailLabyrinth/blob/main/Moves.png" width="300"><br/>
 8. Snail has 3 sensors to sense whether cell is painted or not:
 > * **Left Sensor** - inspects left cell relative to snail;
 > * **Center Sensor** - inspects forward cell next to snail to heading direction;
 > * **Right Sensor** - inspects right cell relative to snail;
-![Snail Sensors](https://github.com/kakhao/SnailLabyrinth/blob/main/Sensors.png)
+<img src="https://github.com/kakhao/SnailLabyrinth/blob/main/Sensors.png" width="300"><br/>
 
