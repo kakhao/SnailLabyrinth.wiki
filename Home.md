@@ -121,7 +121,7 @@ YES! you can play without computer and there are several options, even you can c
 5. _Controller_ draws labyrinth according [rules](#MainRules) mentioned above;
 6. _Controller_ starts the game and places all snails on start cell;
 7. Then begins game steps, on each step:
-7.1. _Controller_ tells to each _Snail_ player sensors sensing for their snails, for example according this picture - "Blue Snail, left and forward";
+<br/>7.1. _Controller_ tells to each _Snail_ player sensors sensing for their snails, for example according this picture - "Blue Snail, left and forward";
 <br/>![Snail Sensing](https://github.com/kakhao/SnailLabyrinth/blob/main/SnailSensing.jpg)<br/>
 7.2. _Snail_ player thinks and replies with [one of possible command](#Step10);
 7.3. _Controller_ executes the command received from _Snail_ with corresponding snail character;
