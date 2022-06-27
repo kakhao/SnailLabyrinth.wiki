@@ -15,14 +15,14 @@
 <br/>![Labyrinth Rules](https://github.com/kakhao/SnailLabyrinth/blob/main/LabyrinthRulesNoParalel.png)<br/>
 9. There is a snail that can move only on painted cells;
 10. Snail can execute only 3 commands:
-> * **Move Forward** - moving forward by one cell in snail's heading direction;
-> * **Turn Left** - turn CCW by 90deg, staying in current cell;
-> * **Turn Right** - turn CW by 90deg, staying in current cell;
+ * **Move Forward** - moving forward by one cell in snail's heading direction;
+ * **Turn Left** - turn CCW by 90deg, staying in current cell;
+ * **Turn Right** - turn CW by 90deg, staying in current cell;
 <br/><img src="https://github.com/kakhao/SnailLabyrinth/blob/main/Moves.png" width="300"><br/>
 <a name="Step11">11. Snail has 3 sensors to sense whether cell is painted or not:
-> * **Left Sensor** - inspects left cell relative to snail;
-> * **Center Sensor** - inspects forward cell next to snail to heading direction;
-> * **Right Sensor** - inspects right cell relative to snail;
+ * **Left Sensor** - inspects left cell relative to snail;
+ * **Center Sensor** - inspects forward cell next to snail to heading direction;
+ * **Right Sensor** - inspects right cell relative to snail;
 <br/><img src="https://github.com/kakhao/SnailLabyrinth/blob/main/Sensors.png" width="300"><br/>
 12. At the Start, snail placed on Start Cell;
 <a name="Step13"></a> 13. Game goes with steps (turns, ticks), at each step snail receives signals on own sensors and snail should reply with any desired command of 3 possible (Move Forward, Turn Left, Turn Right);
