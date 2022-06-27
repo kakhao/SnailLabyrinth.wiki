@@ -130,3 +130,11 @@ YES! you can play without computer and there are several options, even you can c
 8. Steps repeat until all snails success or it's obvious that snail isn't able to finish;
 9. After that _Controller_ places all snails at the starting position and sage 2 begins, when all snails should try to reach finish in fewer steps, for _Controller_ second stage is absolutely same as the first, just snails should use another logics.
 
+### Action Game
+What if snail character is the snail player by itself? Suppose floor tile is grid and snail player should move through it with covered ayes. Game controller directs him according commands he/she replies. All other rules are the same. Try it, it should be funny, more funny is to try orienting without a paper just on own memory.
+
+All variants can be played with looped or nonlooped labyrinths, just players should know witch option is chosen in advance.
+
+## Resume
+
+I believe that good programmer isn't a person who just remembers all statements and rules of the language perfectly. I think first of all, programmer is a person who think a special way creating an algorithm for the task he has and maybe he forgets some syntax, but you can refer to it in doc anytime but you newer refer to algorithm you need. Modern software market consumes programmers as code writers with syntax knowledge and for business it's too hard and risky to search a persons with ability on thinking out of box. Try to improve your ability of thinking, train your brain whole life.
