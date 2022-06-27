@@ -123,10 +123,10 @@ YES! you can play without computer and there are several options, even you can c
 7. Then begins game steps, on each step:
 <br/>7.1. _Controller_ tells to each _Snail_ player sensors sensing for their snails, for example according this picture - "Blue Snail, left and forward";
 <br/>![Snail Sensing](https://github.com/kakhao/SnailLabyrinth/blob/main/SnailSensing.jpg)<br/>
-7.2. _Snail_ player thinks and replies with [one of possible command](#Step10);
-7.3. _Controller_ executes the command received from _Snail_ with corresponding snail character;
-7.4. If snail goes on empty cell, _Controller_ informs _Snail_ about failure and the character is places at the starting position;
-7.5. If snail reaches Finish Cell, _Controller_ informs _Snail_ about success;
+7.2. _Snail_ player thinks and replies with [one of possible command](#Step10);<br/>
+7.3. _Controller_ executes the command received from _Snail_ with corresponding snail character;<br/>
+7.4. If snail goes on empty cell, _Controller_ informs _Snail_ about failure and the character is places at the starting position;<br/>
+7.5. If snail reaches Finish Cell, _Controller_ informs _Snail_ about success;<br/>
 8. Steps repeat until all snails success or it's obvious that snail isn't able to finish;
 9. After that _Controller_ places all snails at the starting position and sage 2 begins, when all snails should try to reach finish in fewer steps, for _Controller_ second stage is absolutely same as the first, just snails should use another logics.
 
