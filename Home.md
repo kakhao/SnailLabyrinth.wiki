@@ -5,8 +5,13 @@
 2. Surface consists of cells drawn by grid;
 3. Any cell can by filled with ink;
 4. There are drawn Labyrinth via filled cells;
+5. Labyrinth should be drawn considering that snail can be move only forward by one cell or turn, no way to jump or go diagonally;
+6. There are two types of the game:
+6.1. Looped Labyrinth - It's allowed routes intersection that may cause looping;
+6.2. Nonlooped Labyrinth - It isn't allowed looped labyrinth, i.e. there are only one way from one point to another and maybe some dead ends;
 5. Labyrinth should have one and only one entry point (Start Cell) and one exit point (Finish Cell);
 <br/>![Labyrinth Drawing](https://github.com/kakhao/SnailLabyrinth/blob/main/Grid1.png)
+6. Labyrinth should be d
 6. There is a snail that can move only on painted cells;
 7. Snail can execute only 3 commands:
 > * **Move Forward** - moving forward by one cell in snail's heading direction;
@@ -53,8 +58,17 @@ This section explains how to play and contest via computer using Unity and C#. N
 12. Select again MainCamera and in inspector window find SnailScripts section, press + sign to add a new record for scripts;
 <br/>![Add Snail Script](https://github.com/kakhao/SnailLabyrinth/blob/main/AddSnailScript.png)
 13. In Assets tab find TestSnail script and drag&drop on a empty script field;
-![SnailScrips List](https://github.com/kakhao/SnailLabyrinth/blob/main/SnailScripts.jpg)
+<br/>![SnailScrips List](https://github.com/kakhao/SnailLabyrinth/blob/main/SnailScripts.jpg)
 
+That's all, you're done now!
+
+### Let's Play and Test
+
+Now you should be able to run game environment and test the game.
+Press start button on Unity ![Start Button](https://github.com/kakhao/SnailLabyrinth/blob/main/StartGame.png)
+You'll see game window
+<br/>![](https://github.com/kakhao/SnailLabyrinth/blob/main/GameWindow.png)<br/>
+First thing to do is to draw a labyrinth. Each click on game screen paints a cell or erases it if already painted. To draw a start cell, you should first click "Start Cell" button, for Finish Cell - "Finish Cell".
 
 
  
