@@ -83,6 +83,17 @@ You'll see game window
 
 ### Now Programming
 Your goal is to create script like "TestSnail" with better logics. To do this, you can just copy this script to a new one created and when done, just add in mainScript field "SnailScripts" as done in step 13 [step 13](#Step13)
+**Rules for Snail Script**
+1. Script represents class that implements interface _ISnail_
+`ublic enum SnailCommand{ NoCommand, MoveForward, TurnRight, TurnLeft}
+public interface ISnail
+{
+    SnailCommand Think(bool LeftSensor, bool CenterSensor, bool RightSensor);
+    string GetName();
+    Color GetColor();
+    void Finish();
+    void Failed();
+}`
 
 
  
