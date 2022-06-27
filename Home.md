@@ -19,13 +19,13 @@
  * **Turn Left** - turn CCW by 90deg, staying in current cell;
  * **Turn Right** - turn CW by 90deg, staying in current cell;
 <br/><img src="https://github.com/kakhao/SnailLabyrinth/blob/main/Moves.png" width="300"><br/>
-<a name="Step11">11. Snail has 3 sensors to sense whether cell is painted or not:
+<a name="Step11"></a>11. Snail has 3 sensors to sense whether cell is painted or not:
  * **Left Sensor** - inspects left cell relative to snail;
  * **Center Sensor** - inspects forward cell next to snail to heading direction;
  * **Right Sensor** - inspects right cell relative to snail;
 <br/><img src="https://github.com/kakhao/SnailLabyrinth/blob/main/Sensors.png" width="300"><br/>
 12. At the Start, snail placed on Start Cell;
-<a name="Step13"></a> 13. Game goes with steps (turns, ticks), at each step snail receives signals on own sensors and snail should reply with any desired command of 3 possible (Move Forward, Turn Left, Turn Right);
+<a name="Step13"></a>13. Game goes with steps (turns, ticks), at each step snail receives signals on own sensors and snail should reply with any desired command of 3 possible (Move Forward, Turn Left, Turn Right);
 14. After snail reply, game controller translates snail according replied command;
 15. If after command execution, snail appeared on empty cell, it placed to Start Cell;
 16. If snail reaches Finish Cell, it informed about success;
