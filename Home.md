@@ -36,8 +36,17 @@ This section explains how to play and contest via computer using Unity and C#. N
 
 **Create Game Project** - 
 1. Open Unity Hub and Create a new Project with 2D template;
-2. On scene explorer locate Main Camera and Select it
+2. On scene explorer locate Main Camera and Select it;
 <br/>![Main Camera](https://github.com/kakhao/SnailLabyrinth/blob/main/Main%20Camera.jpg)
-3. Shows up inspector tab, locate and press Add Component button
+3. Shows up inspector tab, locate and press Add Component button;
 <br/>![Add Component](https://github.com/kakhao/SnailLabyrinth/blob/main/Add%20Component.jpg)
+4. Find in appeared menu New Script and press it, enter new script name **mainScript**;
+5. New Script Element should appeared in inspector tab, you can use menu to edit it;
+<br/>![Edit Script](https://github.com/kakhao/SnailLabyrinth/blob/main/EditScrip.png)
+6. You should see Script Text in Visual Studio Editor window;
+7. Open [mainScript.cs](https://github.com/kakhao/SnailLabyrinth/blob/main/mainScript.cs) from this repository and copy whole script text;
+8. Select whole text in Visual Studio window and paste copied script text from repository, all text should be replaced by copied text, after paste you should see something like this
+<br/>![Script](https://github.com/kakhao/SnailLabyrinth/blob/main/Script.jpg)
+
+
  
