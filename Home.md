@@ -82,7 +82,7 @@ You'll see game window
 
 
 ### Now Programming
-Your goal is to create script like "TestSnail" with better logics. To do this, you can just copy this script to a new one created and when done, just add in mainScript field "SnailScripts" as done in step 13 [Go to Real Cool Heading section](#Step13)
+Your goal is to create script like "TestSnail" with better logics. To do this, you can just copy this script to a new one created and when done, just add in mainScript field "SnailScripts" as done in step 13 [step 13](#Step13)
 
 
  
