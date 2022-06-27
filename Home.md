@@ -25,7 +25,7 @@
 > * **Right Sensor** - inspects right cell relative to snail;
 <br/><img src="https://github.com/kakhao/SnailLabyrinth/blob/main/Sensors.png" width="300"><br/>
 12. At the Start, snail placed on Start Cell;
-13. Game goes with steps (turns, ticks), at each step snail receives signals on own sensors and snail should reply with any desired command of 3 possible (Move Forward, Turn Left, Turn Right);
+#Step13 13. Game goes with steps (turns, ticks), at each step snail receives signals on own sensors and snail should reply with any desired command of 3 possible (Move Forward, Turn Left, Turn Right);
 14. After snail reply, game controller translates snail according replied command;
 15. If after command execution, snail appeared on empty cell, it placed to Start Cell;
 16. If snail reaches Finish Cell, it informed about success;
@@ -82,7 +82,7 @@ You'll see game window
 
 
 ### Now Programming
-Your goal is to create script like "TestSnail" with better logics. To do this, you can just copy this script to a new one created and when done, just add in mainScript field "SnailScripts" as done in step 13
+Your goal is to create script like "TestSnail" with better logics. To do this, you can just copy this script to a new one created and when done, just add in mainScript field "SnailScripts" as done in step 13 [Go to Real Cool Heading section](#Step13)
 
 
  
