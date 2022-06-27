@@ -93,15 +93,15 @@ Then add your script to mainScript's list "SnailScripts" as done in [step 13](#S
 **Rules for Snail Script**
 1. Script represents class that implements interface _ISnail_
 
-`public enum SnailCommand{ NoCommand, MoveForward, TurnRight, TurnLeft}`<br/>
-`public interface ISnail
-{
-    SnailCommand Think(bool LeftSensor, bool CenterSensor, bool RightSensor);
-    string GetName();
-    Color GetColor();
-    void Finish();
-    void Failed();
-}`
+`public enum SnailCommand{ NoCommand, MoveForward, TurnRight, TurnLeft}`
+`public interface ISnail`
+`{`
+    `SnailCommand Think(bool LeftSensor, bool CenterSensor, bool RightSensor);`
+    `string GetName();`
+    `Color GetColor();`
+    `void Finish();`
+    `void Failed();`
+`}`
 
 2. Method _Think_ is called on each step with parameters according current states of [3 sensors](#Step11);
 3. _GetName_ method should return a name of the snail (player);
