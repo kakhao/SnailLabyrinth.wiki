@@ -25,3 +25,19 @@
 13. If snail reaches Finish Cell, it informed about success;
 14. After finish reached, game can be restarted and snail should try to reach Finish Cell as fast as possible (i.e. in fewer number of steps)
 
+## Computer Environment
+
+This section explains how to play and contest via computer using Unity and C#. No need of professional knowledge of C#, just basics, like Variables, Arrays, Lists, Iterations. Remember, this challenge to train algorithmic thinking not to learn specific programming language, although some of you may try to play with coding to get more optimized code with different optimization options (used memory/speed/clear code/… maybe even beautiful code)
+
+### Environment Preparation - How to Install/Configure
+
+**Install Unity** - You can download and install free version from [Unity Site](https://unity.com/) , no additional Unity options are necessary to play game.
+**Visual Studio** - For old unity versions it isn't necessary but anyway it's better to install from [Visual Studio Site](https://visualstudio.microsoft.com/), you need Visual Studio Code or Visual Studio (choose Community Edition, it's free). Visual Studio Code is lighter than Visual Studio IE, in other hand Visual Studio have more tools for programming. 
+
+**Create Game Project** - 
+1. Open Unity Hub and Create a new Project with 2D template;
+2. On scene explorer locate Main Camera and Select it
+<br/>![Main Camera](https://github.com/kakhao/SnailLabyrinth/blob/main/Main%20Camera.jpg)
+3. Shows up inspector tab, locate and press Add Component button
+<br/>![Add Component](https://github.com/kakhao/SnailLabyrinth/blob/main/Add%20Component.jpg)
+ 
