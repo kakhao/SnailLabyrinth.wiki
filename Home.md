@@ -86,7 +86,7 @@ You'll see game window
 ### Now Programming
 Your goal is to create script like "TestSnail" with better logics. To do this, you can just copy this script to a new one created and when done. After coping, you should change a name of Class to your script name (find in script text "public class TestSnail : ISnail" and change there only word "TestSnail" with name of your script/class)
 <br/>![](https://github.com/kakhao/SnailLabyrinth/blob/main/ClassName.jpg)<br/>
-Then add in mainScript field "SnailScripts" as done in [step 13](#Step13)
+Then add your script to mainScript's list "SnailScripts" as done in [step 13](#Step13)
 **Rules for Snail Script**
 1. Script represents class that implements interface _ISnail_
 
@@ -100,10 +100,12 @@ public interface ISnail
     void Failed();
 }`
 
-1.1. Method _Think_ is called on each step with parameters according current states of [3 sensors](#Step11);
-1.2. _GetName_ method should return a name of the snail (player);
-1.3. _GetColor_ method should return a color of he snail (player);
-1.4. Method _Finish_ is called when snail reaches Finish Cell;
-1.5. Method _Failed_ is called when snail fails, it occurs when snail tries to move to empty cell; 
-If you don't understand what is the Interface, don't worry, just edit SnailScript functions and do not touch 
+2. Method _Think_ is called on each step with parameters according current states of [3 sensors](#Step11);
+3. _GetName_ method should return a name of the snail (player);
+4. _GetColor_ method should return a color of he snail (player);
+5. Method _Finish_ is called when snail reaches Finish Cell;
+6. Method _Failed_ is called when snail fails, it occurs when snail tries to move to empty cell; 
+If you don't understand what is the Interface, don't worry, just edit SnailScript functions and do not touch functions definitions;
+7. No special statements like reflection or threading should be used to avoid cheating;
+
  
