@@ -69,7 +69,18 @@ Now you should be able to run game environment and test the game.
 Press start button on Unity ![Start Button](https://github.com/kakhao/SnailLabyrinth/blob/main/StartGame.png)
 You'll see game window
 <br/>![](https://github.com/kakhao/SnailLabyrinth/blob/main/GameWindow.png)<br/>
-First thing to do is to draw a labyrinth. Each click on game screen paints a cell or erases it if already painted. To draw a start cell, you should first click "Start Cell" button, for Finish Cell - "Finish Cell".
+**First thing to do is to draw a labyrinth**: 
+* Each click on game screen paints a cell or erases it if already painted. 
+* To draw a start cell, you should first click "Start Cell" button, for Finish Cell - "Finish Cell"; 
+* Any time you can zoom/unzoom game field by scrolling and move if by drugging;
+* Button "Save" saves drawn labyrinth, "Load" - loads respectively;
+* Button "Start" runs the snail, first it placed in start cell and then game controls snail(snails) step by step;
+* In running state you'll see steps count passed after start and "Stop" button;
+* When (if) snail reaches Finish Cell, you should press "Stop" button and then press "Start" again, this way Snail will be placed at start position but without erasing it's "memory", therefore it can try to go shortest way;
+* If you press "Reset" button, snail gets amnesia
+<br/>![Amnesia](https://github.com/kakhao/SnailLabyrinth/blob/main/Amnesia.jpg)<br/>
+
+
 
 
  
