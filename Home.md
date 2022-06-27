@@ -9,26 +9,27 @@
 6. There are two types of the game:
 6.1. Looped Labyrinth - It's allowed routes intersection that may cause looping;
 6.2. Nonlooped Labyrinth - It isn't allowed looped labyrinth, i.e. there are only one way from one point to another and maybe some dead ends;
-5. Labyrinth should have one and only one entry point (Start Cell) and one exit point (Finish Cell);
+7. Labyrinth should have one and only one entry point (Start Cell) and one exit point (Finish Cell);
 <br/>![Labyrinth Drawing](https://github.com/kakhao/SnailLabyrinth/blob/main/Grid1.png)
-6. Labyrinth should be d
-6. There is a snail that can move only on painted cells;
-7. Snail can execute only 3 commands:
+8. Labyrinth lines can intersect but can't be parallelly and touching;
+<br/>![Labyrinth Rules](https://github.com/kakhao/SnailLabyrinth/blob/main/LabyrinthRulesNoParalel.png)<br/>
+9. There is a snail that can move only on painted cells;
+10. Snail can execute only 3 commands:
 > * **Move Forward** - moving forward by one cell in snail's heading direction;
 > * **Turn Left** - turn CCW by 90deg, staying in current cell;
 > * **Turn Right** - turn CW by 90deg, staying in current cell;
 <br/><img src="https://github.com/kakhao/SnailLabyrinth/blob/main/Moves.png" width="300"><br/>
-8. Snail has 3 sensors to sense whether cell is painted or not:
+11. Snail has 3 sensors to sense whether cell is painted or not:
 > * **Left Sensor** - inspects left cell relative to snail;
 > * **Center Sensor** - inspects forward cell next to snail to heading direction;
 > * **Right Sensor** - inspects right cell relative to snail;
 <br/><img src="https://github.com/kakhao/SnailLabyrinth/blob/main/Sensors.png" width="300"><br/>
-9. At the Start, snail placed on Start Cell;
-10. Game goes with steps (turns, ticks), at each step snail receives signals on own sensors and snail should reply with any desired command of 3 possible (Move Forward, Turn Left, Turn Right);
-11. After snail reply, game controller translates snail according replied command;
-12. If after command execution, snail appeared on empty cell, it placed to Start Cell;
-13. If snail reaches Finish Cell, it informed about success;
-14. After finish reached, game can be restarted and snail should try to reach Finish Cell as fast as possible (i.e. in fewer number of steps)
+12. At the Start, snail placed on Start Cell;
+13. Game goes with steps (turns, ticks), at each step snail receives signals on own sensors and snail should reply with any desired command of 3 possible (Move Forward, Turn Left, Turn Right);
+14. After snail reply, game controller translates snail according replied command;
+15. If after command execution, snail appeared on empty cell, it placed to Start Cell;
+16. If snail reaches Finish Cell, it informed about success;
+17. After finish reached, game can be restarted and snail should try to reach Finish Cell as fast as possible (i.e. in fewer number of steps)
 
 ## Computer Environment
 
