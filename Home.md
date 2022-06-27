@@ -138,3 +138,7 @@ All variants can be played with looped or nonlooped labyrinths, just players sho
 ## Resume
 
 I believe that good programmer isn't a person who just remembers all statements and rules of the language perfectly. I think first of all, programmer is a person who think a special way creating an algorithm for the task he has and maybe he forgets some syntax, but you can refer to it in doc anytime but you newer refer to algorithm you need. Modern software market consumes programmers as code writers with syntax knowledge and for business it's too hard and risky to search a persons with ability on thinking out of box. Try to improve your ability of thinking, train your brain whole life.
+
+![Brain Wrestling](https://github.com/kakhao/SnailLabyrinth/blob/main/brains-wrestlin.jpg)
+
+
