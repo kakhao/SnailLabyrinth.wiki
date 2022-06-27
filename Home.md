@@ -1,5 +1,6 @@
 # **Snail Labyrinth Challenge**
 
+<a name="MainRules"></a>
 ## Main Rules
 1. Game goes on flat (2D) surface;
 2. Surface consists of cells drawn by grid;
@@ -14,6 +15,7 @@
 8. Labyrinth lines can intersect but can't be parallelly and touching;
 <br/>![Labyrinth Rules](https://github.com/kakhao/SnailLabyrinth/blob/main/LabyrinthRulesNoParalel.png)<br/>
 9. There is a snail that can move only on painted cells;
+<a name="Step10"></a>
 10. Snail can execute only 3 commands:
    * **Move Forward** - moving forward by one cell in snail's heading direction;
    * **Turn Left** - turn CCW by 90deg, staying in current cell;
@@ -108,4 +110,23 @@ public interface ISnail
 If you don't understand what is the Interface, don't worry, just edit SnailScript functions and do not touch functions definitions;
 7. No special statements like reflection or threading should be used to avoid cheating;
 
- 
+## Without Computer? 
+YES! you can play without computer and there are several options, even you can create your own version.
+### Table Game
+1. Two players at least should take part;
+2. We need exactly one with _Controller_ role and one or several players with _Snail_ roles;
+3. All players need a piece of paper (better checkered) and pen;
+4. _Controller_ also needs snail characters, as much as _Snails_ participate. Character should fit in labyrinth grid cell and have some sign of heading. You can cut out it from cartoon sheet, something like this
+<br/>![Snail Character](https://github.com/kakhao/SnailLabyrinth/blob/main/SnailCharacter.jpg)<br/>
+5. _Controller_ draws labyrinth according [rules](#MainRules) mentioned above;
+6. _Controller_ starts the game and places all snails on start cell;
+7. Then begins game steps, on each step:
+7.1. _Controller_ tells to each _Snail_ player sensors sensing for their snails, for example according this picture - "Blue Snail, left and forward";
+<br/>![Snail Sensing](https://github.com/kakhao/SnailLabyrinth/blob/main/SnailSensing.jpg)<br/>
+7.2. _Snail_ player thinks and replies with [one of possible command](#Step10);
+7.3. _Controller_ executes the command received from _Snail_ with corresponding snail character;
+7.4. If snail goes on empty cell, _Controller_ informs _Snail_ about failure and the character is places at the starting position;
+7.5. If snail reaches Finish Cell, _Controller_ informs _Snail_ about success;
+8. Steps repeat until all snails success or it's obvious that snail isn't able to finish;
+9. After that _Controller_ places all snails at the starting position and sage 2 begins, when all snails should try to reach finish in fewer steps, for _Controller_ second stage is absolutely same as the first, just snails should use another logics.
+
