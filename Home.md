@@ -50,6 +50,11 @@ This section explains how to play and contest via computer using Unity and C#. N
 9. On Project browser, find Assets folder, by right click, select Create > C# Script;
 10. Name a new script by TestSnail;
 11. Open in repository [TestSnail.cs](https://github.com/kakhao/SnailLabyrinth/blob/main/TestSnail.cs) and copy and paste text to your script to replace all existing text.
+12. Select again MainCamera and in inspector window find SnailScripts section, press + sign to add a new record for scripts;
+<br/>![Add Snail Script](https://github.com/kakhao/SnailLabyrinth/blob/main/AddSnailScript.png)
+13. In Assets tab find TestSnail script and drag&drop on a empty script field;
+![SnailScrips List](https://github.com/kakhao/SnailLabyrinth/blob/main/SnailScripts.jpg)
+
 
 
  
