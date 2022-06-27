@@ -47,6 +47,9 @@ This section explains how to play and contest via computer using Unity and C#. N
 7. Open [mainScript.cs](https://github.com/kakhao/SnailLabyrinth/blob/main/mainScript.cs) from this repository and copy whole script text;
 8. Select whole text in Visual Studio window and paste copied script text from repository, all text should be replaced by copied text, after paste you should see something like this
 <br/>![Script](https://github.com/kakhao/SnailLabyrinth/blob/main/Script.jpg)
+9. On Project browser, find Assets folder, by right click, select Create > C# Script;
+10. Name a new script by TestSnail;
+11. Open in repository [TestSnail.cs](https://github.com/kakhao/SnailLabyrinth/blob/main/TestSnail.cs) and copy and paste text to your script to replace all existing text.
 
 
  
