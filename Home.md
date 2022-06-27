@@ -19,7 +19,7 @@
 > * **Turn Left** - turn CCW by 90deg, staying in current cell;
 > * **Turn Right** - turn CW by 90deg, staying in current cell;
 <br/><img src="https://github.com/kakhao/SnailLabyrinth/blob/main/Moves.png" width="300"><br/>
-11. Snail has 3 sensors to sense whether cell is painted or not:
+<a name="Step11">11. Snail has 3 sensors to sense whether cell is painted or not:
 > * **Left Sensor** - inspects left cell relative to snail;
 > * **Center Sensor** - inspects forward cell next to snail to heading direction;
 > * **Right Sensor** - inspects right cell relative to snail;
@@ -82,9 +82,12 @@ You'll see game window
 
 
 ### Now Programming
-Your goal is to create script like "TestSnail" with better logics. To do this, you can just copy this script to a new one created and when done, just add in mainScript field "SnailScripts" as done in step 13 [step 13](#Step13)
+Your goal is to create script like "TestSnail" with better logics. To do this, you can just copy this script to a new one created and when done. After coping, you should change a name of Class to your script name (find in script text "public class TestSnail : ISnail" and change there only word "TestSnail" with name of your script/class)
+<br/>![](https://github.com/kakhao/SnailLabyrinth/blob/main/ClassName.jpg)<br/>
+Then add in mainScript field "SnailScripts" as done in [step 13](#Step13)
 **Rules for Snail Script**
 1. Script represents class that implements interface _ISnail_
+
 `ublic enum SnailCommand{ NoCommand, MoveForward, TurnRight, TurnLeft}
 public interface ISnail
 {
@@ -95,5 +98,10 @@ public interface ISnail
     void Failed();
 }`
 
-
+1.1. Method _Think_ is called on each step with parameters according current states of [3 sensors](#Step13);
+1.2. _GetName_ method should return a name of the snail (player);
+1.3. _GetColor_ method should return a color of he snail (player);
+1.4. Method _Finish_ is called when snail reaches Finish Cell;
+1.5. Method _Failed_ is called when snail fails, it occurs when snail tries to move to empty cell; 
+If you don't understand what is the Interface, don't worry, just edit SnailScript functions and do not touch 
  
