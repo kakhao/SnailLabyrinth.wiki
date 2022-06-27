@@ -62,8 +62,8 @@ This section explains how to play and contest via computer using Unity and C#. N
 10. Name a new script by TestSnail;
 11. Open in repository [TestSnail.cs](https://github.com/kakhao/SnailLabyrinth/blob/main/TestSnail.cs) and copy and paste text to your script to replace all existing text.
 12. Select again MainCamera and in inspector window find SnailScripts section, press + sign to add a new record for scripts;
-<br/>![Add Snail Script](https://github.com/kakhao/SnailLabyrinth/blob/main/Images/AddSnailScript.png)
-[create an anchor](#step13)13. In Assets tab find TestSnail script and drag&drop on a empty script field;
+<br/>![Add Snail Script](https://github.com/kakhao/SnailLabyrinth/blob/main/Images/AddSnailScript.png)<br/>
+13. In Assets tab find TestSnail script and drag&drop on a empty script field;
 <br/>![SnailScrips List](https://github.com/kakhao/SnailLabyrinth/blob/main/Images/SnailScripts.jpg)
 
 That's all, you're done now!
@@ -93,7 +93,7 @@ Then add your script to mainScript's list "SnailScripts" as done in [step 13](#S
 **Rules for Snail Script**
 1. Script represents class that implements interface _ISnail_
 
-`ublic enum SnailCommand{ NoCommand, MoveForward, TurnRight, TurnLeft}
+`public enum SnailCommand{ NoCommand, MoveForward, TurnRight, TurnLeft}<br/>
 public interface ISnail
 {
     SnailCommand Think(bool LeftSensor, bool CenterSensor, bool RightSensor);
