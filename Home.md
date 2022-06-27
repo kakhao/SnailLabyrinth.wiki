@@ -6,7 +6,7 @@
 3. Any cell can by filled with ink;
 4. There are drawn Labyrinth via filled cells;
 5. Labyrinth should have one and only one entry point and one exit point;
-</br>![Labyrinth Drawing](https://github.com/kakhao/SnailLabyrinth/blob/main/Grid1.png)
+<br/>![Labyrinth Drawing](https://github.com/kakhao/SnailLabyrinth/blob/main/Grid1.png)
 6. There is a snail that can move only on painted cells;
 7. Snail can execute only 3 commands:
 > * **Move Forward** - moving forward by one cell in snail's heading direction;
