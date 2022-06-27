@@ -93,8 +93,8 @@ Then add your script to mainScript's list "SnailScripts" as done in [step 13](#S
 **Rules for Snail Script**
 1. Script represents class that implements interface _ISnail_
 
-`public enum SnailCommand{ NoCommand, MoveForward, TurnRight, TurnLeft}<br/>
-public interface ISnail
+`public enum SnailCommand{ NoCommand, MoveForward, TurnRight, TurnLeft}`<br/>
+`public interface ISnail
 {
     SnailCommand Think(bool LeftSensor, bool CenterSensor, bool RightSensor);
     string GetName();
