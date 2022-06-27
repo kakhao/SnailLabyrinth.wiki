@@ -77,7 +77,7 @@ You'll see game window
 * Button "Start" runs the snail, first it placed in start cell and then game controls snail(snails) step by step;
 * In running state you'll see steps count passed after start and "Stop" button;
 * When (if) snail reaches Finish Cell, you should press "Stop" button and then press "Start" again, this way Snail will be placed at start position but without erasing it's "memory", therefore it can try to go shortest way;
-* If you press "Reset" button, snail gets amnesia
+* If you press "Reset Game" button, snail gets amnesia
 <br/>![Amnesia](https://github.com/kakhao/SnailLabyrinth/blob/main/Amnesia.jpg)<br/>
 
 
