@@ -114,6 +114,7 @@ If you don't understand what is the Interface, don't worry, just edit SnailScrip
 7. No special statements like reflection or threading should be used to avoid cheating;
 
 <br/>The game should looks like this YouTube video<br/>
+
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Kde-H2LuM0w" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Without Computer? 
