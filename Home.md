@@ -114,9 +114,7 @@ If you don't understand what is the Interface, don't worry, just edit SnailScrip
 7. No special statements like reflection or threading should be used to avoid cheating;
 
 <br/>The game should looks like this YouTube video<br/>
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=Kde-H2LuM0w" target="_blank">
- <img src="http://img.youtube.com/vi/Kde-H2LuM0w/mqdefault.jpg" alt="Watch the video" width="480" border="10" />
-</a><br/>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Kde-H2LuM0w" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Without Computer? 
 YES! you can play without computer and there are several options, even you can create your own version.
