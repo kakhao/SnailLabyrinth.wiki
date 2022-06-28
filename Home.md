@@ -118,6 +118,9 @@ If you don't understand what is the Interface, don't worry, just edit SnailScrip
  <img src="http://img.youtube.com/vi/Kde-H2LuM0w/mqdefault.jpg" alt="Watch the video" width="240" height="180" border="10" />
 </a><br/>
 
+<br/>
+[![Game Sample](http://img.youtube.com/vi/Kde-H2LuM0w/mqdefault.jpg)](http://www.youtube.com/watch?feature=player_embedded&v=Kde-H2LuM0w)
+
 ## Without Computer? 
 YES! you can play without computer and there are several options, even you can create your own version.
 ### Table Game
