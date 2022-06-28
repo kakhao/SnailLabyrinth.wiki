@@ -118,7 +118,7 @@ If you don't understand what is the Interface, don't worry, just edit SnailScrip
  <img src="http://img.youtube.com/vi/Kde-H2LuM0w/mqdefault.jpg" alt="Watch the video" width="240" height="180" border="10" />
 </a><br/>
 
-[![Game Sample](http://img.youtube.com/vi/v=Kde-H2LuM0w/0.jpg)](http://www.youtube.com/watch?v=Kde-H2LuM0w "Game Sample")
+[![Game Sample](http://img.youtube.com/vi/Kde-H2LuM0w/0.jpg)](http://www.youtube.com/watch?v=Kde-H2LuM0w "Game Sample")
 
 
 ## Without Computer? 
