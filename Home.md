@@ -118,11 +118,6 @@ If you don't understand what is the Interface, don't worry, just edit SnailScrip
  <img src="http://img.youtube.com/vi/Kde-H2LuM0w/mqdefault.jpg" alt="Watch the video" width="240" height="180" border="10" />
 </a><br/>
 
-<div align="left">
-      <a href="https://www.youtube.com/watch?v=Kde-H2LuM0w">
-         <img src="https://img.youtube.com/vi/Kde-H2LuM0w/0.jpg" style="width:100%;">
-      </a>
-</div>
 
 ## Without Computer? 
 YES! you can play without computer and there are several options, even you can create your own version.
