@@ -113,7 +113,7 @@ public interface ISnail
 If you don't understand what is the Interface, don't worry, just edit SnailScript functions and do not touch functions definitions;
 7. No special statements like reflection or threading should be used to avoid cheating;
 
-<br/>The game should looks like this YouTube video
+<br/>The game should looks like this YouTube video<br/>
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=Kde-H2LuM0w" target="_blank">
  <img src="http://img.youtube.com/vi/Kde-H2LuM0w/mqdefault.jpg" alt="Watch the video" width="480" border="10" />
 </a><br/>
